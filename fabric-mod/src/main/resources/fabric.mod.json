@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "mcstore",
+  "version": "0.3.0",
+  "name": "MCStore 方块文件存储",
+  "description": "在单人世界中通过快捷键存取文件，无方块实体的1024状态编码、区块批量读写和自定义取回目录。",
+  "environment": "client",
+  "license": "MIT",
+  "entrypoints": {"client": ["dev.mcstore.fabric.MCStoreClient"]},
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.167.0",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

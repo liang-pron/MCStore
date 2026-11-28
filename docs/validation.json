@@ -1,0 +1,27 @@
+{
+  "version": "0.3.0",
+  "minecraft": "26.3",
+  "new_container_version": 5,
+  "palette": "stable1024-v1",
+  "symbols": 1024,
+  "bits_per_block": 10,
+  "tile_bytes": 5120,
+  "new_storage_block_entities": 0,
+  "block_types": 394,
+  "legacy_read_formats": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "python_tests_passed": 39,
+  "java_format_tests_passed": true,
+  "no_entity_candidates": 2017,
+  "surviving_candidates": 1972,
+  "persisted_probe_cells_verified": 14260,
+  "new_storage_saved_chunks_checked": 9,
+  "new_storage_saved_block_entities": 0,
+  "existing_world_migration": false,
+  "jar_sha256": "2da3712ef2e43fe13217521b5b6ba52e3db5971efb902d8eadabeda7ec292370",
+  "build_discovery_tests": 2
+}
